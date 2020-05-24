@@ -26,9 +26,10 @@ Step 5: Now build the image using:
 $docker build -t <image name> .
 ```
 
-Eg:                                    $docker build -t Doubtfire-web .
+```
+Eg:$docker build -t Doubtfire-web .
 
-
+```
 Step 6: All of the dependencies of Doubtfire will be downloaded and created into an image 
 
 
